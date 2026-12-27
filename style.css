@@ -3,4 +3,6 @@
 }
 .body{
   background-color:blue;
+  tqext-align:center;
+  text-decoration:underline;
 }
